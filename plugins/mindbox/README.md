@@ -1,9 +1,11 @@
 # mindbox
 
-> **Early Access.** This is the Early Access build of the plugin: new skills and new versions
-> arrive here first and may change before they reach the main marketplace. Install either
-> this marketplace or [agent-skills](https://github.com/mindbox-cloud/agent-skills), not both:
-> both ship a plugin named `mindbox`, and their commands would collide.
+> **Early Access.** This is the Early Access build of the plugin: some new skills and new
+> versions are published here for early testing and may change before they reach the main
+> marketplace. Others go to the main marketplace directly, so this build may lack a skill the
+> main marketplace has, or carry an older version of it. Install either this marketplace or
+> [agent-skills](https://github.com/mindbox-cloud/agent-skills), not both: both ship a plugin
+> named `mindbox`, and their commands would collide.
 
 Build marketing scenarios, audience filters and emails in a Mindbox project from
 plain-language requests, answer questions about the project's figures, and explain why a
@@ -36,12 +38,13 @@ access to a specific project is granted when you sign in.
 
 ## Boundaries
 
-- Nothing is launched, paused, stopped or deleted, and no mailing is activated. A flow is
-  handed over as a draft, with a checklist of what a human still has to do.
-- No campaign is sent, activated or deleted: only a test send to the project's test
-  recipients is available. Saving an email, editing a campaign and a test send each wait
-  for your explicit confirmation, and a version conflict is handed back to you rather than
-  retried.
+- Nothing is launched, paused, stopped or deleted, and no mailing is activated on its own:
+  a test run, which you confirm explicitly, activates the mailings that are already ready to
+  send. A flow is handed over as a draft, with a checklist of what a human still has to do.
+- Apart from the test run above, no campaign is sent, activated or deleted: only a test
+  send to the project's test recipients is available. Saving an email, editing a campaign
+  and a test send each wait for your explicit confirmation, and a version conflict is
+  handed back to you rather than retried.
 - Building a filter does not save a segment or change project data. A link or segment name
   cannot be imported as a filter.
 - Analytics is read-only: it queries the project's analytics data and changes nothing.
