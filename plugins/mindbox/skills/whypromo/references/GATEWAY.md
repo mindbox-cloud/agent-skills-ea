@@ -12,10 +12,8 @@ servers of its own. If the `loyalty_*` tools are not visible, the MCP connection
 dropped: say that the promotion diagnostics service could not be reached and suggest reconnecting the server
 (`/mcp` in Claude Code).
 
-A client connection serves one project and the tools have no `tenant` argument. Where the schema does have one,
-it is the project's system name in Latin letters, taken from
-the subdomain of the admin-panel link. The server normalizes case itself; any other deviation in spelling is
-rejected. The optional `reason` argument is free text — "why this call"; it does not affect the response.
+A client connection serves one project and the tools take no project argument. The optional `reason` argument is
+free text — "why this call"; it does not affect the response.
 
 ## Response shape
 
@@ -83,9 +81,3 @@ What to do when `loyalty_explain_promotions` answered "An error occurred…":
    promotion number ([ESCALATION.md](ESCALATION.md)).
 
 The catalog read at step 2 is useful later — do not call it a second time.
-
-## `tenants_list`
-
-If the connected server offers `tenants_list`, use it once to confirm the project's system name; otherwise
-ask the user for it. No arguments. Needed when the project name is ambiguous or the server answered that the
-project is not available; in all other cases the name is taken from the admin-panel link.

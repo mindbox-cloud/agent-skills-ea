@@ -12,12 +12,11 @@ explicitly: the reference is out of date.
 
 If the answer is not in these three tools, name what is unknown and stop. Promotion settings beyond the
 version used by the calculation (`promotion.history`), the promotion tree, filters and the change history
-are not in the response. If the connected server offers `tenants_list`, it is needed only to confirm the
-project's system name ([GATEWAY.md § tenants_list](GATEWAY.md#tenants_list)).
+are not in the response.
 
 ## `loyalty_find_order_calculations` — the order's calculations
 
-Input: **exactly one** of the two order ids, plus `tenant` where the schema has it — `orderExternalId` (string, surrounding whitespace
+Input: **exactly one** of the two order ids — `orderExternalId` (string, surrounding whitespace
 is trimmed) or `orderInternalId` (**integer**, not a quoted string: a value of the wrong type is rejected by
 schema validation before it reaches the service).
 
@@ -199,7 +198,7 @@ reason-code catalog of the promotion diagnostics service and reaches you by two 
 
 `loyalty_reason_codes` returns `locale` and `entries[]` of `key` + `text`: the templates as stored, with
 `${ Macro }` placeholders unfilled. Call it **once per conversation**: the server has a single catalog,
-`tenant` does not affect the response, and a second call returns the same thing. `entries[]` has no service
+and a second call returns the same thing. `entries[]` has no service
 key for "no data".
 
 **The key** is `code` and `failureKind` joined with `_`: `SelectionCriterionFailed_CustomerNotInSegment`.

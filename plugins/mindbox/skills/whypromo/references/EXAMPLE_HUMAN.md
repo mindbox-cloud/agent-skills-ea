@@ -6,7 +6,7 @@ One end-to-end pass: what the user wrote, what came back from the tools, what th
 
 > `https://demo-shop.mindbox.ru/promotions/40124947 8813322`
 
-A promotion link and an order number. The project `demo-shop` and the promotion `40124947` come from the link; the order `8813322` is next to it. `tenant`, where the schema has it, is `demo-shop`.
+A promotion link and an order number. The project `demo-shop` and the promotion `40124947` come from the link; the order `8813322` is next to it.
 
 `loyalty_find_order_calculations` with `orderExternalId: "8813322"` answers `FOUND`: one order, with one
 history entry carrying a `calculationId`. Nothing to choose from, so no questions to the user; go straight to
